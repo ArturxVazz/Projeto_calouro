@@ -1,4 +1,7 @@
 package com.vestibulando.exception;
 
-public class UserException {
+public class UserException extends RuntimeException {
+    public UserException (String message){
+        super(message);
+    }
 }
