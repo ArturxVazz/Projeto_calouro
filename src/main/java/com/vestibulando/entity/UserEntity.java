@@ -4,6 +4,7 @@ import jakarta.persistence.*;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;
 import lombok.AllArgsConstructor;
+import lombok.Builder;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 
@@ -12,6 +13,7 @@ import lombok.NoArgsConstructor;
 @Table(name="tb_users")
 @NoArgsConstructor
 @AllArgsConstructor
+@Builder
 public class UserEntity {
 
     @Id
@@ -27,9 +29,4 @@ public class UserEntity {
     @NotBlank
     @Size(min = 8, message = "A senha deve ter no minimo 8 caracteres")
     private String password;
-
-    private String targetCourse;
-
-    private String focusSubject;
-
 }
